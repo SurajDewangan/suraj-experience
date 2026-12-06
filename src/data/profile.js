@@ -1,0 +1,82 @@
+export const profile = {
+  name: "Suraj Dewangan",
+  initials: "SD",
+  role: "Frontend Developer",
+  experience: "3+ Years",
+  experienceYears: 3,
+  status: "Open to Work",
+  availability: "Immediate Joining",
+  noticePeriod: "0 Days Notice Period",
+  location: "India",
+  email: "surajdewangan356@gmail.com",
+  phone: "+91 8435751597",
+  linkedinUrl: "www.linkedin.com/in/suraj-dewangan-6a39b2233",
+  githubUrl: "",
+  resumePath: "/suraj-dewangan-resume.pdf",
+  roles: ["Frontend Developer", "React.js Developer", "Web Designer"],
+  summary:
+    "I am a passionate Frontend Developer with 3+ years of experience in developing responsive websites, modern user interfaces, landing pages, and web applications. I have practical experience working with HTML, CSS, JavaScript, React.js, Tailwind CSS, and Bootstrap. I focus on creating user-friendly, responsive, and visually appealing web experiences.",
+  company: {
+    name: "Teknikforce",
+    position: "Frontend Developer",
+    duration: "3+ Years",
+    responsibilities: [
+      "Developed responsive website layouts using HTML, CSS, JavaScript, and Bootstrap.",
+      "Created modern and responsive landing pages and sales pages.",
+      "Worked on frontend UI development and website customization.",
+      "Converted design concepts into functional web interfaces.",
+      "Improved website layouts for mobile, tablet, and desktop devices.",
+      "Uploaded, managed, and maintained websites on hosting servers.",
+      "Worked on improving user experience and website performance.",
+      "Collaborated with team members to complete frontend development tasks.",
+    ],
+  },
+  experienceTechnologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "Responsive Design"],
+  skills: [
+    { name: "HTML5", level: 92, group: "Core" },
+    { name: "CSS3", level: 90, group: "Core" },
+    { name: "JavaScript", level: 84, group: "Core" },
+    { name: "React.js", level: 78, group: "Framework" },
+    { name: "Tailwind CSS", level: 84, group: "Framework" },
+    { name: "Bootstrap", level: 88, group: "Framework" },
+    { name: "Responsive Web Design", level: 92, group: "Practice" },
+    { name: "REST API", level: 72, group: "Practice" },
+    { name: "Axios", level: 70, group: "Practice" },
+    { name: "Git & GitHub", level: 72, group: "Tools" },
+  ],
+  projects: [
+    {
+      name: "Responsive Landing Page",
+      description:
+        "A conversion-focused landing page designed to present a product clearly across desktop, tablet, and mobile screens.",
+      technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
+      imageLabel: "Landing page preview",
+      liveUrl: "",
+      githubUrl: "",
+    },
+    {
+      name: "Modern Web Interface",
+      description:
+        "A clean, component-based interface demonstrating reusable UI patterns and a consistent responsive layout.",
+      technologies: ["React.js", "Tailwind CSS", "JavaScript"],
+      imageLabel: "Web interface preview",
+      liveUrl: "",
+      githubUrl: "",
+    },
+    {
+      name: "Sales Page Experience",
+      description:
+        "A structured sales page with clear content hierarchy, accessible interactions, and mobile-friendly sections.",
+      technologies: ["HTML", "CSS", "JavaScript"],
+      imageLabel: "Sales page preview",
+      liveUrl: "",
+      githubUrl: "",
+    },
+  ],
+};
+
+export const navigation = [
+  { label: "About Me", path: "/" },
+  { label: "Work Experience", path: "/experience" },
+  { label: "Skills & Contact", path: "/skills-contact" },
+];
