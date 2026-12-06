@@ -15,7 +15,7 @@ export const profile = {
   resumePath: "/suraj-dewangan-resume.pdf",
   roles: ["Frontend Developer", "React.js Developer", "Web Designer"],
   summary:
-    "I am a passionate Frontend Developer with 3+ years of experience in developing responsive websites, modern user interfaces, landing pages, and web applications. I have practical experience working with HTML, CSS, JavaScript, React.js, Tailwind CSS, and Bootstrap. I focus on creating user-friendly, responsive, and visually appealing web experiences.",
+    "I am a passionate Frontend Developer with 3+ years of experience in developing responsive websites, modern user interfaces, landing pages, and web applications. I have practical experience working with HTML, CSS, JavaScript, React.js, Tailwind CSS, and Bootstrap. I focus on creating user-friendly, responsive, and visually appealing web experiences",
   company: {
     name: "Teknikforce",
     position: "Frontend Developer",
