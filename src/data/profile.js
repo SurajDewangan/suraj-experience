@@ -41,7 +41,7 @@ export const profile = {
      "Debugged UI issues and enhanced site loading performance using Chrome DevTools",
     ],
   },
-  experienceTechnologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "Responsive Design"],
+  experienceTechnologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "Responsive Design","Php"],
   skills: [
     { name: "HTML5", level: 92, group: "Core" },
     { name: "CSS3", level: 90, group: "Core" },
@@ -56,32 +56,41 @@ export const profile = {
   ],
   projects: [
     {
-      name: "Responsive Landing Page",
+      name: "Product Explorer",
       description:
-        "A conversion-focused landing page designed to present a product clearly across desktop, tablet, and mobile screens.",
-      technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-      imageLabel: "Landing page preview",
-      liveUrl: "",
-      githubUrl: "",
-    },
-    {
-      name: "Modern Web Interface",
-      description:
-        "A clean, component-based interface demonstrating reusable UI patterns and a consistent responsive layout.",
-      technologies: ["React.js", "Tailwind CSS", "JavaScript"],
-      imageLabel: "Web interface preview",
-      liveUrl: "",
-      githubUrl: "",
-    },
-    {
-      name: "Sales Page Experience",
-      description:
-        "A structured sales page with clear content hierarchy, accessible interactions, and mobile-friendly sections.",
-      technologies: ["HTML", "CSS", "JavaScript"],
-      imageLabel: "Sales page preview",
-      liveUrl: "",
-      githubUrl: "",
-    },
+    "A modern product browsing application featuring API integration, real-time search, category filtering, and dynamic product detail pages with a responsive user interface.",
+  technologies: [
+    "React.js",
+    "JavaScript",
+    "Tailwind CSS",
+    "Axios",
+    "React Router",
+    "DummyJSON API"
+  ],
+  imageLabel: "Product Explorer preview",
+  imgUrl:"/images/Product-Explorer-preview.jpg",
+  liveUrl: "https://product-explorer-pd.vercel.app/",
+  // githubUrl: "YOUR_GITHUB_URL",
+    }
+    // ,
+    // {
+    //   name: "Modern Web Interface",
+    //   description:
+    //     "A clean, component-based interface demonstrating reusable UI patterns and a consistent responsive layout.",
+    //   technologies: ["React.js", "Tailwind CSS", "JavaScript"],
+    //   imageLabel: "Web interface preview",
+    //   liveUrl: "",
+    //   githubUrl: "",
+    // },
+    // {
+    //   name: "Sales Page Experience",
+    //   description:
+    //     "A structured sales page with clear content hierarchy, accessible interactions, and mobile-friendly sections.",
+    //   technologies: ["HTML", "CSS", "JavaScript"],
+    //   imageLabel: "Sales page preview",
+    //   liveUrl: "",
+    //   githubUrl: "",
+    // },
   ],
 };
 
