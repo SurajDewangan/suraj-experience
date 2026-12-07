@@ -98,22 +98,17 @@ ${message}`;
 
       
 
-      {/* <div className="mb-16">
+      <div className="mb-16">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
           <SectionLabel>Projects & work samples</SectionLabel>
-          <p className="mb-5 text-sm text-slate-500">Project links can be added in <code>src/data/profile.js</code>.</p>
+          {/* <p className="mb-5 text-sm text-slate-500">Project links can be added in <code>src/data/profile.js</code>.</p> */}
         </div>
         <div className="grid gap-5 lg:grid-cols-3">
           {profile.projects.map((project, index) => (
             <Reveal key={project.name} delay={index * 0.07}>
               <article className="project-card">
                 <div className={`project-preview project-preview-${index + 1}`} role="img" aria-label={project.imageLabel}>
-                  <div className="preview-window">
-                    <div className="preview-window-bar"><i /><i /><i /></div>
-                    <div className="preview-lines"><span /><span /><span /></div>
-                    <div className="preview-blocks"><span /><span /></div>
-                  </div>
-                  <span className="preview-label">{project.imageLabel}</span>
+                 <img src={project.imgUrl} alt="image" />
                 </div>
                 <div className="p-5">
                   <h3 className="font-display text-lg font-extrabold text-ink">{project.name}</h3>
@@ -123,14 +118,14 @@ ${message}`;
                   </div>
                   <div className="mt-5 flex flex-wrap gap-2 border-t border-slate-100 pt-4">
                     <ProjectAction url={project.liveUrl} label="Live demo" icon={ExternalLink} />
-                    <ProjectAction url={project.githubUrl} label="GitHub" icon={Github} />
+                    {/* <ProjectAction url={project.githubUrl} label="GitHub" icon={Github} /> */}
                   </div>
                 </div>
               </article>
             </Reveal>
           ))}
         </div>
-      </div> */}
+      </div>
 
       <div className="contact-section" id="contact">
         <div className="contact-copy">
