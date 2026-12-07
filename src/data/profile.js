@@ -31,6 +31,16 @@ export const profile = {
       "Collaborated with team members to complete frontend development tasks.",
     ],
   },
+  company2: {
+    name: "Digital Buddies",
+    position: "PHP Developer",
+    duration: "5 Months",
+    responsibilities: [
+     "Integrated dynamic PHP backend functionality with modern frontend UI components.",
+     "Optimized page layouts and styling elements for consistent cross-browser and cross-device performance.",
+     "Debugged UI issues and enhanced site loading performance using Chrome DevTools",
+    ],
+  },
   experienceTechnologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "Responsive Design"],
   skills: [
     { name: "HTML5", level: 92, group: "Core" },

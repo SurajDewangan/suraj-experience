@@ -57,7 +57,59 @@ export default function Experience() {
               ))}
             </div>
           </div>
+          
         </Reveal>
+     
+      </div>
+        <div className="experience-layout mt-4">
+        <div className="timeline-rail" aria-hidden="true"><span /></div>
+        <Reveal className="experience-card">
+          <div className="experience-card-heading">
+            <div className="company-icon"><BriefcaseBusiness size={23} /></div>
+            <div className="min-w-0 flex-1">
+              <p className="eyebrow">COMPANY</p>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-ink">{profile.company2.name}</h2>
+            </div>
+            <span className="current-role-badge">Professional experience</span>
+          </div>
+
+          <div className="experience-meta">
+            <div>
+              <p className="meta-label">POSITION</p>
+              <p className="mt-1 font-bold text-slate-800">{profile.company2.position}</p>
+            </div>
+            <div>
+              <p className="meta-label">EXPERIENCE</p>
+              <p className="mt-1 inline-flex items-center gap-2 font-bold text-slate-800">
+                <Clock3 size={15} className="text-cyan" /> {profile.company2.duration}
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-8">
+            <p className="meta-label">KEY RESPONSIBILITIES</p>
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              {profile.company2.responsibilities.map((responsibility, index) => (
+                <article className="responsibility-card" key={responsibility}>
+                  <span className="responsibility-check"><Check size={14} /></span>
+                  <p>{responsibility}</p>
+                  <span className="responsibility-index">{String(index + 1).padStart(2, "0")}</span>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-8 border-t border-slate-100 pt-6">
+            <p className="meta-label">TECHNOLOGIES & FOCUS</p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {profile.experienceTechnologies.map((technology) => (
+                <span className="skill-tag" key={technology}>{technology}</span>
+              ))}
+            </div>
+          </div>
+          
+        </Reveal>
+     
       </div>
 
       <div className="mt-12 grid gap-4 sm:grid-cols-3">
