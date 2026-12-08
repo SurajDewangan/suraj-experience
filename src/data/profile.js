@@ -72,16 +72,29 @@ export const profile = {
   liveUrl: "https://product-explorer-pd.vercel.app/",
   // githubUrl: "YOUR_GITHUB_URL",
     }
-    // ,
-    // {
-    //   name: "Modern Web Interface",
-    //   description:
-    //     "A clean, component-based interface demonstrating reusable UI patterns and a consistent responsive layout.",
-    //   technologies: ["React.js", "Tailwind CSS", "JavaScript"],
-    //   imageLabel: "Web interface preview",
-    //   liveUrl: "",
-    //   githubUrl: "",
-    // },
+    ,
+   
+{
+  name: "Nova Sound",
+
+  description:
+    "A modern headphone product landing page designed to showcase Nova Sound with premium visuals, interactive color selection, smooth animations, and responsive layouts. Features product highlights, customer testimonials, and an engaging user experience across all devices.",
+
+  technologies: [
+    "React.js",
+    "Tailwind CSS",
+    "JavaScript",
+    "Framer Motion",
+    "Lucide React"
+  ],
+
+  imageLabel: "Nova Sound headphone landing page preview",
+  imgUrl:"/images/Nova-Sound-preview.jpg",
+
+  liveUrl: "https://nova-sound-sd.vercel.app/",
+  // githubUrl: "",
+},
+
     // {
     //   name: "Sales Page Experience",
     //   description:
