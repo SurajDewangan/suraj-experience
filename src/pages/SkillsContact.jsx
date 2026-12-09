@@ -112,7 +112,40 @@ ${message}`;
                 </div>
                 <div className="p-5">
                   <h3 className="font-display text-lg font-extrabold text-ink">{project.name}</h3>
-                  <p className="mt-2 min-h-[72px] text-sm leading-6 text-slate-600">{project.description}</p>
+   
+   
+<div className="relative group">
+  <p className="mt-2 min-h-[72px] text-sm leading-6 text-slate-600 line-clamp-4">
+    {project.description}
+  </p>
+
+  {/* White Professional Tooltip */}
+  <div
+    className="
+      absolute left-0 top-full z-50 mt-3
+      w-[320px] max-w-[85vw]
+      rounded-xl border border-slate-200
+      bg-white p-4
+      text-sm leading-6 text-slate-700
+      shadow-xl shadow-slate-900/10
+      opacity-0 invisible translate-y-2
+      group-hover:opacity-100
+      group-hover:visible group-hover:translate-y-0
+      transition-all duration-300 ease-out
+      pointer-events-none
+    "
+  >
+    <span className="mb-2 block text-xs font-semibold uppercase tracking-wider text-black-700">
+      Project Description
+    </span>
+
+    {project.description}
+
+    <span className="absolute -top-1.5 left-6 h-3 w-3 rotate-45 border-l border-t border-slate-200 bg-white" />
+  </div>
+</div>
+
+
                   <div className="mt-4 flex flex-wrap gap-2">
                     {project.technologies.map((technology) => <span className="mini-tag" key={technology}>{technology}</span>)}
                   </div>

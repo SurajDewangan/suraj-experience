@@ -94,6 +94,26 @@ export const profile = {
   liveUrl: "https://nova-sound-sd.vercel.app/",
   // githubUrl: "",
 },
+{
+  name: "Velocity X",
+
+  description:
+    "A premium sneaker brand landing page designed to showcase the VX-01 performance sneaker with bold visuals, interactive color selection, smooth animations, and responsive layouts. Features animated product showcases, technology highlights, customer testimonials, an interactive FAQ section, and an engaging shopping experience across all devices.",
+
+  technologies: [
+    "React.js",
+    "Tailwind CSS",
+    "JavaScript",
+    "Framer Motion",
+    "Lucide React"
+  ],
+
+  imageLabel: "Velocity X sneaker landing page preview",
+  imgUrl: "/images/Velocity-X-preview.jpg",
+
+  liveUrl: "https://velocity-x-sd.vercel.app/",
+  // githubUrl: "",
+}
 
     // {
     //   name: "Sales Page Experience",
