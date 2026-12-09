@@ -5,7 +5,7 @@ export const profile = {
   experience: "3+ Years",
   experienceYears: 3,
   status: "Open to Work",
-  availability: "Immediate Joining",
+  availability: "Immediate Joiner",
   noticePeriod: "0 Days Notice Period",
   location: "India",
   email: "surajdewangan356@gmail.com",
