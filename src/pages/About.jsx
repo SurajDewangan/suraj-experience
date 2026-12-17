@@ -4,6 +4,7 @@ import { ArrowDownToLine, ArrowRight, BriefcaseBusiness, MapPin, Sparkles } from
 import { Link } from "react-router-dom";
 import { profile } from "../data/profile.js";
 import { Reveal } from "../components/UI.jsx";
+import pic from "/images/pic.jpg";
 
 function RoleRotator() {
   const [index, setIndex] = useState(0);
@@ -71,7 +72,7 @@ export default function About() {
             <div className="profile-art-card">
               <div className="profile-art-top"><span>CAREER SNAPSHOT</span><Sparkles size={16} /></div>
               <div className="profile-placeholder" role="img" aria-label="Professional profile image placeholder">
-                <div className="placeholder-ring"><img src="https://media.licdn.com/dms/image/v2/D5635AQEyyylUq33KXw/profile-framedphoto-shrink_800_800/profile-framedphoto-shrink_800_800/0/1678114957816?e=1797170400&v=beta&t=QBcmcgtGIXAr4IsofOv50rFM0H3HDvoQ90-dscxwqDY"  alt="image" /></div>
+                <div className="placeholder-ring"><img src={pic}  alt="image" /></div>
                 <div className="placeholder-caption">PROFILE PHOTO</div>
               </div>
               <div className="profile-card-bottom">

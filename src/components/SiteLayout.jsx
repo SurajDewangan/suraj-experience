@@ -3,6 +3,7 @@ import { Link, NavLink } from "react-router-dom";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import { navigation, profile } from "../data/profile.js";
+import pic from "/images/pic.jpg";
 
 export function SiteLayout({ children }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -18,7 +19,7 @@ export function SiteLayout({ children }) {
             aria-label={`${profile.name}, home`}
             onClick={() => setMenuOpen(false)}
           >
-            <span className="brand-mark"><img src="https://media.licdn.com/dms/image/v2/D5635AQEyyylUq33KXw/profile-framedphoto-shrink_800_800/profile-framedphoto-shrink_800_800/0/1678114957816?e=1797170400&v=beta&t=QBcmcgtGIXAr4IsofOv50rFM0H3HDvoQ90-dscxwqDY" width="40" alt="image" /></span>
+            <span className="brand-mark"><img src={pic} width="40" alt="image" /></span>
             <span className="hidden font-display text-sm font-bold tracking-tight text-ink sm:block">
               {profile.name}
             </span>
